@@ -1,0 +1,6 @@
+Test,Before fix,After fix,Bug fixed
+test_r1_square,FAILED,PASSED,Yes
+test_r2_is_eligible,FAILED,PASSED,Yes
+test_r3_calculate_average_empty_list,FAILED,PASSED,Yes
+test_r4_remove_duplicates,FAILED,PASSED,Yes
+test_r5_binary_search_single_element,FAILED,PASSED,Yes
